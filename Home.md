@@ -1,1 +1,1 @@
-[使用PowerShell读取并打开日志文件中的抽卡记录页面](./%E4%BD%BF%E7%94%A8PowerShell%E8%AF%BB%E5%8F%96%E5%B9%B6%E6%89%93%E5%BC%80%E6%97%A5%E5%BF%97%E6%96%87%E4%BB%B6%E4%B8%AD%E7%9A%84%E6%8A%BD%E5%8D%A1%E8%AE%B0%E5%BD%95%E9%A1%B5%E9%9D%A2)
+[常见问题](https://github.com/sunfkny/genshin-gacha-export/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
